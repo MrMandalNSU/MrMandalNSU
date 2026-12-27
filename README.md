@@ -2,7 +2,7 @@
   <img src="assets/banner.jpg" alt="Sudipta Mandal, Senior Product Engineer. Backend, frontend, cloud, and agentic AI.">
 </a>
 
-## Hi, I'm Sudipta 👋
+## Hi, I'm Sudipta 👋 <picture><source media="(prefers-color-scheme: dark)" srcset="https://sudipta.xyz/api/views?theme=dark"><img align="right" src="https://sudipta.xyz/api/views?theme=light" alt="Profile views"></picture>
 
 I'm a **Senior Product Engineer** at [InteliOps.ai](https://inteliops.ai/), with 6+ years of experience, mostly in remote teams.
 
