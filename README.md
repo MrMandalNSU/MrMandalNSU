@@ -73,4 +73,7 @@ Most of the code is private, but every project has a **system design page** on [
 
 [sudipta.xyz](https://sudipta.xyz) · [LinkedIn](https://www.linkedin.com/in/mrmandal/) · [mr.mandal16@gmail.com](mailto:mr.mandal16@gmail.com)
 
-<img src="https://raw.githubusercontent.com/MrMandalNSU/MrMandalNSU/output/snake.svg" alt="A snake eating my GitHub contributions">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MrMandalNSU/MrMandalNSU/output/blocks-dark.svg">
+  <img src="https://raw.githubusercontent.com/MrMandalNSU/MrMandalNSU/output/blocks-light.svg" width="100%" alt="My GitHub contributions from the last year, falling into place as blocks">
+</picture>
