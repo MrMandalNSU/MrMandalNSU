@@ -6,7 +6,7 @@
 
 I'm a **Senior Product Engineer** at [InteliOps.ai](https://inteliops.ai/), with 6+ years of experience, mostly in remote teams.
 
-I take features from PRD to production: technical design, APIs, frontend, cloud, and deployment. My deepest experience is in backend. I also work with multiple AI agents for code exploration, implementation, testing, and review, and I stay responsible for what ships.
+I take features from PRD to production: technical design, APIs, frontend, cloud, and deployment. My deepest experience is in backend. I also build with AI agents every day, and I stay responsible for what ships.
 
 ## Things I've built
 
@@ -33,6 +33,23 @@ I take features from PRD to production: technical design, APIs, frontend, cloud,
 | [**Color Cuddle**](https://colorcuddle.sudipta.xyz/) | A colour puzzle game | Next.js, React |
 
 Most of the code is private, but every project has a **system design page** on [my portfolio](https://sudipta.xyz/#projects).
+
+## Agentic AI
+
+<img src="assets/ai-stack.svg" alt="Claude, GPT, Gemini, Claude Code, Cursor, Codex, Antigravity">
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>🧭 Agent workflows</b><br>Several AI agents explore code, implement, test, and review, from PRD to production.</td>
+    <td width="50%" valign="top"><b>🧠 The right model for each task</b><br>Claude Fable, Opus, and Sonnet, GPT, Gemini, and Composer, chosen by complexity and the reasoning needed.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>🧩 Context engineering</b><br>Persistent memory, structured context, and MCP servers keep agents reliable.</td>
+    <td valign="top"><b>📈 Results</b><br>50% higher R&D productivity at Cargo Stream, with less repetitive work.</td>
+  </tr>
+</table>
+
+<img src="assets/agentic-flow.svg" alt="How I build with AI agents: I start from the PRD and design, agents explore, implement, test, and review, then I check and ship. Persistent memory, structured context, and MCP servers support the agents.">
 
 ## Tech I work with
 
