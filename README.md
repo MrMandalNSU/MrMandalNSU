@@ -1,78 +1,59 @@
-<h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> I'm Sudipta Mandal</h1>
-<h3 align="center">A Software Engineer With 5+ Years of Industry Experience</h3>
+<a href="https://sudipta.xyz">
+  <img src="assets/banner.jpg" alt="Sudipta Mandal, Senior Product Engineer. Backend, frontend, cloud, and agentic AI.">
+</a>
 
-![](https://komarev.com/ghpvc/?username=MrMandalNSU&color=blue&style=flat-square&abbreviated=true)
-## 📄 About Me
-```json
-{
-  "name": "Sudipta Mandal",
-  "current_company": "Cargo Stream",
-  "designation": "Senior Software Engineer",
-  "portfolio": "https://sudipta.xyz/",
-  "email": "mr.mandal16@gmail.com",
-  "skills": ["node.js", "express.js", "laravel", "GraphQL", "MySQL", "AWS", "React", "Next.js"],
-  "agentic_ai_skills": ["Context Engineering", "MCP Server Pipelines", "Agentic Workflow Automation", "Claude Code", "Cursor", "Antigravity", "Codex", "Gemini"],
-  "learning": ["Harness Engineering", "DevOps", "Software Securities"],
-  "interest": ["Web", "Backend Engineering", "machine learning", "LLM", "Database", "Distributed System", "Cloud", "System Design"]
-}
-```
+## Hi, I'm Sudipta 👋
 
-<div>
-  <br> <br>
-</div>
+I'm a **Senior Product Engineer** at [InteliOps.ai](https://inteliops.ai/), with 6+ years of experience, mostly in remote teams.
 
-## 💻 Technologies I have Worked on
+I take features from PRD to production: technical design, APIs, frontend, cloud, and deployment. My deepest experience is in backend. I also work with multiple AI agents for code exploration, implementation, testing, and review, and I stay responsible for what ships.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" alt="laravel logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" height="40" alt="graphql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40" alt="googlecloud logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-</div>
-<div>
-  <br> <br>
-</div>
+## Things I've built
 
-## 🔎 Sneak Peek of my Public Profile
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="https://valodash.sudipta.xyz/"><img src="assets/valodash.svg" width="44" alt=""><br><b>ValoDash</b></a><br><sub>Team analytics for Valorant players</sub></td>
+    <td align="center" width="33%"><a href="https://sudipta.xyz/projects/asksudipta?try=assistant"><img src="assets/cat.svg" width="44" alt=""><br><b>AskSudipta</b></a><br><sub>A RAG chatbot about my work</sub></td>
+    <td align="center" width="33%"><a href="https://bdxrate.sudipta.xyz/"><img src="assets/bdxrate.svg" width="44" alt=""><br><b>BDXRate</b></a><br><sub>Exchange rates of 32 Bangladeshi banks</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://text.sudipta.xyz/"><img src="assets/textanalyzer.svg" height="44" alt=""><br><b>Text Analyzer</b></a><br><sub>Text statistics and formatting tools</sub></td>
+    <td align="center"><a href="https://dse.sudipta.xyz/"><img src="assets/dsescript.svg" width="44" alt=""><br><b>DSE Ops</b></a><br><sub>Dhaka Stock Exchange SME market data</sub></td>
+    <td align="center"><a href="https://colorcuddle.sudipta.xyz/"><img src="assets/colorcuddle.svg" width="44" alt=""><br><b>Color Cuddle</b></a><br><sub>A colour puzzle game</sub></td>
+  </tr>
+</table>
 
-###
+| Project | What it does | Built with |
+|:--|:--|:--|
+| [**ValoDash**](https://valodash.sudipta.xyz/) | Team analytics and rankings for Valorant players | TypeScript, Next.js, Express, PostgreSQL |
+| [**AskSudipta**](https://sudipta.xyz/projects/asksudipta?try=assistant) | A RAG chatbot that answers questions about my work | TypeScript, Express, Gemini, pgvector |
+| [**BDXRate**](https://bdxrate.sudipta.xyz/) | Daily exchange rates of 32 Bangladeshi banks, checked and compared | Python, Next.js, PostgreSQL, Docker |
+| [**Text Analyzer**](https://text.sudipta.xyz/) ([code](https://github.com/MrMandalNSU/text-analyzer)) | Text statistics and formatting tools | Node.js, Express, React, MongoDB |
+| [**DSE Ops**](https://dse.sudipta.xyz/) | Daily market data from the Dhaka Stock Exchange SME board | Node.js, Next.js, Supabase |
+| [**Color Cuddle**](https://colorcuddle.sudipta.xyz/) | A colour puzzle game | Next.js, React |
 
-<div align="center">
-  <a href="https://codeforces.com/profile/mr_mandal">
-  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=mr_mandal&theme=dracula&order=3" height="200" />
-  </a>
-</div>
+Most of the code is private, but every project has a **system design page** on [my portfolio](https://sudipta.xyz/#projects).
 
+## Tech I work with
 
+<img src="assets/stack.svg" alt="TypeScript, Node.js, Express, Laravel, Next.js, React, Vite, Tailwind CSS, PostgreSQL, MySQL, Redis, Python, AWS, Google Cloud, Docker, GitHub Actions">
 
+<table>
+  <tr><td><b>Backend</b></td><td>TypeScript, Node.js, Express.js, Laravel, PHP, Python, GraphQL</td></tr>
+  <tr><td><b>Frontend</b></td><td>Next.js, React, Vite, Tailwind CSS, MUI</td></tr>
+  <tr><td><b>Data</b></td><td>PostgreSQL, MySQL, DynamoDB, MongoDB, Redis</td></tr>
+  <tr><td><b>Cloud</b></td><td>AWS, Google Cloud, Docker, GitHub Actions</td></tr>
+  <tr><td><b>Agentic AI</b></td><td>Claude Code, Cursor, Codex, MCP, context engineering, RAG</td></tr>
+</table>
 
-###
-<!--
-<img src="https://raw.githubusercontent.com/MrMandalNSU/MrMandalNSU/output/snake.svg" alt="Snake animation" />
--->
-###
+## Beyond work
+
+- Ranked 97th of 190 teams at the ACM ICPC Dhaka Regional, and reached Specialist (1426) on [Codeforces](https://codeforces.com/profile/Mr_Mandal)
+- Published [research on Bangla opinion mining](https://ieeexplore.ieee.org/document/9689860) at ICCIT 2021
+- Mentored 50+ students in competitive programming
+
+## Say hello
+
+[sudipta.xyz](https://sudipta.xyz) · [LinkedIn](https://www.linkedin.com/in/mrmandal/) · [mr.mandal16@gmail.com](mailto:mr.mandal16@gmail.com)
+
+<img src="https://raw.githubusercontent.com/MrMandalNSU/MrMandalNSU/output/snake.svg" alt="A snake eating my GitHub contributions">
