@@ -12,14 +12,14 @@ I take features from PRD to production: technical design, APIs, frontend, cloud,
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="https://valodash.sudipta.xyz/"><img src="assets/valodash.svg" width="44" alt=""><br><b>ValoDash</b></a><br><sub>Team analytics for Valorant players</sub></td>
-    <td align="center" width="33%"><a href="https://sudipta.xyz/projects/asksudipta?try=assistant"><img src="assets/cat.svg" width="44" alt=""><br><b>AskSudipta</b></a><br><sub>A RAG chatbot about my work</sub></td>
-    <td align="center" width="33%"><a href="https://bdxrate.sudipta.xyz/"><img src="assets/bdxrate.svg" width="44" alt=""><br><b>BDXRate</b></a><br><sub>Exchange rates of 32 Bangladeshi banks</sub></td>
+    <td align="center" width="282"><a href="https://valodash.sudipta.xyz/"><img src="assets/valodash.svg" width="44" alt=""><br><b>ValoDash</b></a><br><sub>Team analytics for Valorant</sub></td>
+    <td align="center" width="282"><a href="https://sudipta.xyz/projects/asksudipta?try=assistant"><img src="assets/cat.svg" width="44" alt=""><br><b>AskSudipta</b></a><br><sub>A RAG chatbot about my work</sub></td>
+    <td align="center" width="282"><a href="https://bdxrate.sudipta.xyz/"><img src="assets/bdxrate.svg" width="44" alt=""><br><b>BDXRate</b></a><br><sub>Exchange rates of 32 banks</sub></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://text.sudipta.xyz/"><img src="assets/textanalyzer.svg" height="44" alt=""><br><b>Text Analyzer</b></a><br><sub>Text statistics and formatting tools</sub></td>
-    <td align="center"><a href="https://dse.sudipta.xyz/"><img src="assets/dsescript.svg" width="44" alt=""><br><b>DSE Ops</b></a><br><sub>Dhaka Stock Exchange SME market data</sub></td>
-    <td align="center"><a href="https://colorcuddle.sudipta.xyz/"><img src="assets/colorcuddle.svg" width="44" alt=""><br><b>Color Cuddle</b></a><br><sub>A colour puzzle game</sub></td>
+    <td align="center" width="282"><a href="https://text.sudipta.xyz/"><img src="assets/textanalyzer.svg" height="44" alt=""><br><b>Text Analyzer</b></a><br><sub>Text stats and formatting</sub></td>
+    <td align="center" width="282"><a href="https://dse.sudipta.xyz/"><img src="assets/dsescript.svg" width="44" alt=""><br><b>DSE Ops</b></a><br><sub>Dhaka SME stock market data</sub></td>
+    <td align="center" width="282"><a href="https://colorcuddle.sudipta.xyz/"><img src="assets/colorcuddle.svg" width="44" alt=""><br><b>Color Cuddle</b></a><br><sub>A colour puzzle game</sub></td>
   </tr>
 </table>
 
@@ -28,9 +28,9 @@ I take features from PRD to production: technical design, APIs, frontend, cloud,
 | [**ValoDash**](https://valodash.sudipta.xyz/) | Team analytics and rankings for Valorant players | TypeScript, Next.js, Express, PostgreSQL |
 | [**AskSudipta**](https://sudipta.xyz/projects/asksudipta?try=assistant) | A RAG chatbot that answers questions about my work | TypeScript, Express, Gemini, pgvector |
 | [**BDXRate**](https://bdxrate.sudipta.xyz/) | Daily exchange rates of 32 Bangladeshi banks, checked and compared | Python, Next.js, PostgreSQL, Docker |
-| [**Text Analyzer**](https://text.sudipta.xyz/) ([code](https://github.com/MrMandalNSU/text-analyzer)) | Text statistics and formatting tools | Node.js, Express, React, MongoDB |
+| [**Text&nbsp;Analyzer**](https://text.sudipta.xyz/) | Text statistics and formatting tools | Node.js, Express, React, MongoDB |
 | [**DSE Ops**](https://dse.sudipta.xyz/) | Daily market data from the Dhaka Stock Exchange SME board | Node.js, Next.js, Supabase |
-| [**Color Cuddle**](https://colorcuddle.sudipta.xyz/) | A colour puzzle game | Next.js, React |
+| [**Color&nbsp;Cuddle**](https://colorcuddle.sudipta.xyz/) | A colour puzzle game | Next.js, React |
 
 Most of the code is private, but every project has a **system design page** on [my portfolio](https://sudipta.xyz/#projects).
 
@@ -45,7 +45,7 @@ Most of the code is private, but every project has a **system design page** on [
   </tr>
   <tr>
     <td valign="top"><b>🧩 Context engineering</b><br>Persistent memory, structured context, and MCP servers keep agents reliable.</td>
-    <td valign="top"><b>📈 Results</b><br>50% higher R&D productivity at Cargo Stream, with less repetitive work.</td>
+    <td valign="top"><b>📈 Results</b><br>50% higher R&D productivity, with less repetitive work.</td>
   </tr>
 </table>
 
